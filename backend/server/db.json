@@ -1,0 +1,34 @@
+{
+  "todo": [
+    {
+      "id": "3785",
+      "title": "Sudu",
+      "completed": false
+    },
+    {
+      "id": "7aea",
+      "title": "RoKo",
+      "completed": false
+    },
+    {
+      "id": "1d1f",
+      "title": "Virat",
+      "completed": false
+    },
+    {
+      "id": "eea4",
+      "title": "ABD",
+      "completed": false
+    },
+    {
+      "id": "2f1f",
+      "title": "Modi",
+      "completed": true
+    },
+    {
+      "id": "80b8",
+      "title": "RCB",
+      "completed": false
+    }
+  ]
+}
